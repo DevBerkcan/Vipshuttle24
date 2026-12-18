@@ -77,7 +77,7 @@ export const homeFaq: Record<Lang, FaqItem[]> = {
     },
     {
       q: 'How do I book VIPSHUTTLE24?',
-      a: 'Call or WhatsApp +49 177 2472408 (24/7), email info@vipshuttle24.de, or send a request via the form on vipshuttle-24.de. Booking at least 24 hours in advance is recommended; short-notice requests are handled by phone.',
+      a: 'Call or WhatsApp +49 177 2472408 (24/7), email info@vipshuttle24.de, or send a request via the form on vipshuttle24.de. Booking at least 24 hours in advance is recommended; short-notice requests are handled by phone.',
     },
     {
       q: 'Is VIPSHUTTLE24 discreet enough for VIPs and executives?',

@@ -4,7 +4,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'vipshuttle-24.de',
+        hostname: 'vipshuttle24.de',
       },
     ],
     formats: ['image/avif', 'image/webp'],
@@ -86,16 +86,16 @@ const nextConfig = {
     ];
   },
 
-  // Redirect www to non-www (canonical)
+  // Canonical domain is vipshuttle24.de — permanently redirect all other hostnames to it.
+  // (If a domain is set up as a redirect in the Vercel dashboard, that setting takes
+  // precedence: set it to "308 Permanent Redirect" there.)
   async redirects() {
-    return [
-      {
-        source: '/:path*',
-        has: [{ type: 'host', value: 'www.vipshuttle-24.de' }],
-        destination: 'https://vipshuttle-24.de/:path*',
-        permanent: true,
-      },
-    ];
+    return ['www.vipshuttle24.de', 'vipshuttle-24.de', 'www.vipshuttle-24.de'].map((host) => ({
+      source: '/:path*',
+      has: [{ type: 'host', value: host }],
+      destination: 'https://vipshuttle24.de/:path*',
+      permanent: true,
+    }));
   },
 };
 

@@ -29,14 +29,14 @@ export const viewport: Viewport = {
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vipshuttle-24.de"),
+  metadataBase: new URL("https://vipshuttle24.de"),
   title: {
     default: "VIPSHUTTLE24",
     template: "%s | VIPSHUTTLE24",
   },
   description:
     "VIPSHUTTLE24 – Premium Chauffeur Service für Unternehmen und VIPs in Düsseldorf, NRW und ganz Deutschland: Business-Fahrten, Flughafentransfer, Messe-Shuttle, Roadshows.",
-  authors: [{ name: "VIPSHUTTLE24", url: "https://vipshuttle-24.de" }],
+  authors: [{ name: "VIPSHUTTLE24", url: "https://vipshuttle24.de" }],
   creator: "VIPSHUTTLE24",
   publisher: "VIPSHUTTLE24",
   robots: {
