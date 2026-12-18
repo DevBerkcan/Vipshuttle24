@@ -9,6 +9,8 @@ import { translations } from '@/i18n/translations';
 import { getPath } from '@/i18n/config';
 import type { Lang } from '@/i18n/translations';
 import JsonLd from '@/components/JsonLd';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 import { getAbsoluteUrl } from '@/i18n/config';
 import { breadcrumbNode, graph, schemaIds, webPageNode } from '@/lib/schema';
 import { company } from '@/i18n/company';
@@ -65,6 +67,8 @@ export default function PersonenschutzPage({ lang }: { lang: Lang }) {
         )}
       />
 
+      <Header />
+
       {/* ── HERO ── */}
       <section className="relative overflow-hidden min-h-screen flex items-center">
         <div className="absolute inset-0">
@@ -83,7 +87,7 @@ export default function PersonenschutzPage({ lang }: { lang: Lang }) {
         <div className="absolute top-0 right-0 w-96 h-96 bg-silver/5 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-platinum/5 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-32 pb-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-36 lg:pt-44 pb-24">
           <Link
             href={`${getPath(lang, 'home')}#services`}
             className="inline-flex items-center gap-2 text-silver/60 hover:text-silver transition-colors duration-300 mb-10 text-sm group"
@@ -353,6 +357,7 @@ export default function PersonenschutzPage({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      <Footer />
     </main>
   );
 }

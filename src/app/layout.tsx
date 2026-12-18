@@ -1,9 +1,24 @@
 import type { Metadata, Viewport } from "next";
 import { headers } from 'next/headers';
+import { Montserrat, Outfit } from "next/font/google";
 import "./globals.css";
 import { LangProvider } from "@/i18n/LangContext";
 import JsonLd from "@/components/JsonLd";
 import { graph, organizationNode, serviceCatalogNode, websiteNode } from "@/lib/schema";
+
+// ─── Fonts: self-hosted via next/font (no request to Google servers → GDPR-friendly, faster) ──
+const outfit = Outfit({
+  subsets: ["latin", "latin-ext"],
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-outfit",
+});
+const montserrat = Montserrat({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-montserrat",
+});
 
 // ─── Viewport (separate export required by Next.js 14+) ──────────────────────
 export const viewport: Viewport = {
@@ -51,7 +66,7 @@ export default function RootLayout({
   const locale = headers().get('x-vip-locale') === 'en' ? 'en' : 'de';
 
   return (
-    <html lang={locale}>
+    <html lang={locale} className={`${outfit.variable} ${montserrat.variable}`}>
       <head>
         {/* Structured Data: company entity graph (page-specific nodes are added per page) */}
         <JsonLd data={graph(organizationNode(), websiteNode(), serviceCatalogNode())} />
@@ -67,18 +82,9 @@ export default function RootLayout({
         <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-        {/* Performance: preconnect */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         {/* Preload hero poster (LCP image) */}
         <link rel="preload" as="image" href="/13.webp" />
 
-        {/* Fonts */}
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
-          rel="stylesheet"
-        />
       </head>
       <body><LangProvider initialLang={locale}>{children}</LangProvider></body>
     </html>

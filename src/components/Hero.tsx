@@ -37,6 +37,11 @@ const Hero = () => {
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-bold text-gradient leading-tight animate-slide-up px-2">
+            {h.h1Keyword && (
+              <span className="block text-lg sm:text-xl md:text-2xl font-semibold tracking-wide text-silver/80 mb-3">
+                {h.h1Keyword}
+              </span>
+            )}
             {h.headline1}<br />{h.headline2}
           </h1>
 

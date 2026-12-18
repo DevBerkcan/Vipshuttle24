@@ -53,14 +53,7 @@ export default function Impressum() {
 
           <section>
             <h2 className="text-xl font-display font-semibold text-silver mb-4">{i.s4Title}</h2>
-            <p className="text-silver/70 leading-relaxed text-sm">
-              {i.s4Text}{' '}
-              <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer"
-                className="text-platinum hover:text-silver transition-colors">
-                https://ec.europa.eu/consumers/odr/
-              </a>
-              . {i.s4Suffix}
-            </p>
+            <p className="text-silver/70 leading-relaxed text-sm">{i.s4Text}</p>
           </section>
 
           <div className="pt-4 border-t border-silver/10">

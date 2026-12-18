@@ -93,7 +93,7 @@ export default function BusinessPage({ lang }: { lang: Lang }) {
           <div className="absolute inset-0 bg-gradient-to-t from-midnight via-transparent to-midnight/60" />
         </div>
 
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-36 pb-20">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-36 lg:pt-44 pb-20">
           <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex items-center gap-2 text-xs sm:text-sm text-silver/60">
               <li><Link href={getPath(lang, 'home')} className="hover:text-silver transition-colors">{c.breadcrumbHome}</Link></li>

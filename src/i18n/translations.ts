@@ -17,7 +17,8 @@ export const translations = {
       home: 'VIPSHUTTLE24 – Startseite',
     },
     hero: {
-      badge: 'Premium Chauffeur Service Düsseldorf',
+      badge: 'Premium · Diskret · 24/7',
+      h1Keyword: 'Chauffeur Service Düsseldorf & NRW',
       headline1: 'Ihre Reise beginnt',
       headline2: 'mit Exzellenz',
       description:
@@ -260,7 +261,7 @@ export const translations = {
       ],
       servicesList: [
         'Airport Transfer Düsseldorf',
-        'Hochzeitsfahrten NRW',
+        'Messe-Shuttle Düsseldorf',
         'Corporate Roadshows',
         'Stundenweise Buchung',
         'VIP-Service',
@@ -273,7 +274,7 @@ export const translations = {
       impressum: {
         pageTitle: 'Impressum | VIPSHUTTLE24 Düsseldorf',
         h1: 'Impressum',
-        s1Title: 'Angaben gemäß § 5 TMG',
+        s1Title: 'Angaben gemäß § 5 DDG',
         s1Name: 'Ahmet Bostanci',
         s1Company: 'Vipshuttle24',
         s1Street: 'Ludwigshafener Straße 35b',
@@ -285,9 +286,8 @@ export const translations = {
         s3Title: 'Allgemeiner Disclaimer',
         s3Text:
           'Für Vollständigkeit, Fehler redaktioneller und technischer Art, Auslassungen sowie die Richtigkeit der Eintragungen kann keine Haftung übernommen werden. Insbesondere kann keine Gewähr für die Vollständigkeit und Richtigkeit von Informationen übernommen werden, die über weiterführende Links erreicht werden. Anbieter sind für die eigenen Inhalte, die sie zur Nutzung bereithalten, nach den allgemeinen Gesetzen verantwortlich. Die Verweise durch Hyperlinks auf Inhalte fremder Webseiten dienen lediglich der Information.',
-        s4Title: 'Streitschlichtung',
-        s4Text: 'Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:',
-        s4Suffix:
+        s4Title: 'Verbraucherstreitbeilegung',
+        s4Text:
           'Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.',
       },
       datenschutz: {
@@ -401,7 +401,7 @@ export const translations = {
       },
       personenschutzDetail: {
   pageTitle: 'Personenschutz Düsseldorf, Köln & NRW | VIPSHUTTLE24',
-  back: '← Zurück zu den Services',
+  back: 'Zurück zu den Services',
 
   // Hero
   heroEyebrow: 'Diskreter Personenschutz',
@@ -531,6 +531,7 @@ export const translations = {
     },
     hero: {
       badge: 'VIP Chauffeur Service Germany – English Speaking',
+      h1Keyword: '',
       headline1: "Germany's Premier",
       headline2: 'VIP Chauffeur Service',
       description:
@@ -788,7 +789,7 @@ export const translations = {
       impressum: {
         pageTitle: 'Legal Notice | VIPSHUTTLE24 Düsseldorf',
         h1: 'Legal Notice',
-        s1Title: 'Information pursuant to § 5 TMG',
+        s1Title: 'Information pursuant to § 5 DDG (German Digital Services Act)',
         s1Name: 'Ahmet Bostanci',
         s1Company: 'Vipshuttle24',
         s1Street: 'Ludwigshafener Straße 35b',
@@ -800,9 +801,8 @@ export const translations = {
         s3Title: 'General Disclaimer',
         s3Text:
           'No liability is accepted for completeness, editorial or technical errors, omissions or the accuracy of entries. In particular, no guarantee can be given for the completeness and accuracy of information reached via external links. Providers are responsible for their own content under general law. References via hyperlinks to third-party website content serve purely for information purposes.',
-        s4Title: 'Dispute Resolution',
-        s4Text: 'The European Commission provides a platform for online dispute resolution (ODR):',
-        s4Suffix:
+        s4Title: 'Consumer Dispute Resolution',
+        s4Text:
           'We are neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board.',
       },
       datenschutz: {
@@ -916,7 +916,7 @@ export const translations = {
       },
       personenschutzDetail: {
   pageTitle: 'Close Protection Düsseldorf, Cologne & NRW | VIPSHUTTLE24',
-  back: '← Back to services',
+  back: 'Back to services',
 
   heroEyebrow: 'Discreet Personal Protection',
   heroH1: 'Close protection across Düsseldorf, Cologne and all of NRW',
