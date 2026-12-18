@@ -19,11 +19,14 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Absolute anchors so the navigation also works on sub pages
+  const home = getPath(lang, 'home');
   const navItems = [
-    { name: t.nav.services, href: '#services' },
-    { name: t.nav.fleet,    href: '#fleet'    },
-    { name: t.nav.gallery,  href: '#gallery'  },
-    { name: t.nav.booking,  href: '#booking'  },
+    { name: t.nav.services, href: `${home}#services` },
+    { name: t.nav.business, href: getPath(lang, 'business') },
+    { name: t.nav.fleet,    href: `${home}#fleet`    },
+    { name: t.nav.gallery,  href: `${home}#gallery`  },
+    { name: t.nav.booking,  href: `${home}#booking`  },
   ];
 
   return (

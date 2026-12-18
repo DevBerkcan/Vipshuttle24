@@ -5,5 +5,5 @@ import { getHomeMetadata } from '@/i18n/seo';
 export const metadata: Metadata = getHomeMetadata('en');
 
 export default function EnglishHomePage() {
-  return <HomePage />;
+  return <HomePage lang="en" />;
 }

@@ -9,6 +9,7 @@ export const localizedPaths = {
     datenschutz: '/datenschutz',
     agb: '/agb',
     personenschutzDetail: '/personenschutz',
+    business: '/business-chauffeur',
   },
   en: {
     home: '/en',
@@ -16,6 +17,7 @@ export const localizedPaths = {
     datenschutz: '/en/privacy-policy',
     agb: '/en/terms-and-conditions',
     personenschutzDetail: '/en/close-protection',
+    business: '/en/corporate-chauffeur-service',
   },
 } as const;
 

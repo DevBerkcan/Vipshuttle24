@@ -1,15 +1,16 @@
 'use client';
 
 import Link from 'next/link';
-import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaWhatsapp, FaFacebook, FaInstagram } from 'react-icons/fa';
+import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaWhatsapp, FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
+import { company } from '@/i18n/company';
 import { useLang } from '@/i18n/LangContext';
 import { getPath } from '@/i18n/config';
 
 const Footer = () => {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const f = t.footer;
   const currentYear = new Date().getFullYear();
-  const { lang } = useLang();
+  const home = getPath(lang, 'home');
 
   return (
     <>
@@ -55,6 +56,17 @@ const Footer = () => {
                 >
                   <FaInstagram className="text-silver/70 group-hover:text-silver transition-colors duration-300" />
                 </a>
+                {company.social.linkedin && (
+                  <a
+                    href={company.social.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={f.liLabel}
+                    className="w-10 h-10 glass-card rounded-lg flex items-center justify-center hover:shadow-glow transition-all duration-300 group"
+                  >
+                    <FaLinkedin className="text-silver/70 group-hover:text-silver transition-colors duration-300" />
+                  </a>
+                )}
                 <a
                   href="https://wa.me/+491772472408"
                   target="_blank"
@@ -73,7 +85,7 @@ const Footer = () => {
               <ul className="space-y-3">
                 {f.navItems.map((item) => (
                   <li key={item.href}>
-                    <a href={item.href} className="text-silver/60 hover:text-silver transition-colors duration-300 text-sm">{item.label}</a>
+                    <a href={`${home}${item.href}`} className="text-silver/60 hover:text-silver transition-colors duration-300 text-sm">{item.label}</a>
                   </li>
                 ))}
               </ul>
@@ -83,7 +95,22 @@ const Footer = () => {
             <div>
               <h3 className="text-silver font-display font-semibold mb-4 text-base lg:text-lg">{f.servicesTitle}</h3>
               <ul className="space-y-3 text-sm text-silver/60">
-                {f.servicesList.map((s) => <li key={s}>{s}</li>)}
+                <li>
+                  <Link href={getPath(lang, 'business')} className="text-silver/80 hover:text-silver transition-colors duration-300">
+                    {f.business}
+                  </Link>
+                </li>
+                {f.servicesList.map((s) =>
+                  s === f.personenschutz ? (
+                    <li key={s}>
+                      <Link href={getPath(lang, 'personenschutzDetail')} className="hover:text-silver transition-colors duration-300">
+                        {s}
+                      </Link>
+                    </li>
+                  ) : (
+                    <li key={s}>{s}</li>
+                  ),
+                )}
               </ul>
             </div>
 

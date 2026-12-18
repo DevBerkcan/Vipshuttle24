@@ -4,6 +4,7 @@ export const translations = {
   de: {
     nav: {
       services: 'Services',
+      business: 'Firmenkunden',
       fleet: 'Fahrzeugflotte',
       gallery: 'Galerie',
       booking: 'Buchung',
@@ -241,6 +242,8 @@ export const translations = {
       datenschutz: 'Datenschutz',
       agb: 'AGB',
       personenschutz: 'Personenschutz',
+      business: 'Business Chauffeur für Firmen',
+      liLabel: 'VipShuttle24 auf LinkedIn',
       whatsappLabel: 'WhatsApp Chat öffnen',
       fbLabel: 'VipShuttle24 auf Facebook',
       igLabel: 'VipShuttle24 auf Instagram',
@@ -514,6 +517,7 @@ export const translations = {
   en: {
     nav: {
       services: 'Services',
+      business: 'Corporate',
       fleet: 'Fleet',
       gallery: 'Gallery',
       booking: 'Booking',

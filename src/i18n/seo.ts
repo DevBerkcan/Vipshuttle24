@@ -19,11 +19,11 @@ export function getHomeMetadata(lang: Lang): Metadata {
 
   return {
     title: isEnglish
-      ? 'VIP Chauffeur Service Germany | English-Speaking Drivers'
-      : 'Chauffeur Service Duesseldorf | Premium Limousinenservice',
+      ? 'VIP & Corporate Chauffeur Service Germany | English-Speaking Drivers'
+      : 'Chauffeur Service Düsseldorf | Business & VIP Limousinenservice',
     description: isEnglish
       ? 'VIP chauffeur service in Germany with English-speaking drivers, luxury Mercedes fleet, airport transfers, roadshows and private hire from Düsseldorf across Germany and Europe.'
-      : 'Premium Chauffeur- und Limousinenservice in Duesseldorf und NRW. Diskrete Fahrer, Mercedes-Flotte, Flughafentransfers, Businessfahrten und VIP-Service rund um die Uhr.',
+      : 'Premium Chauffeur- und Limousinenservice in Düsseldorf und NRW für Unternehmen und VIPs. Diskrete Fahrer, Mercedes-Flotte, Flughafentransfer, Messe-Shuttle, Roadshows – 24/7.',
     keywords: isEnglish
       ? [
         'VIP chauffeur service Germany',
@@ -44,6 +44,8 @@ export function getHomeMetadata(lang: Lang): Metadata {
         'Mercedes Chauffeur Service',
         'VIP Fahrservice Deutschland',
         'Gruppentransfer NRW',
+        'Business Chauffeur Düsseldorf',
+        'Messe Shuttle Düsseldorf',
       ],
     alternates: getAlternates('home', lang),
     openGraph: {
@@ -60,7 +62,7 @@ export function getHomeMetadata(lang: Lang): Metadata {
         : 'Diskreter Premium Chauffeur-Service in Düsseldorf und NRW für Business, Flughafen und VIP-Fahrten.',
       images: [
         {
-          url: '/og-image.webp',
+          url: '/og-image.jpg',
           width: 1200,
           height: 630,
           alt: 'VIPSHUTTLE24 chauffeur service',
@@ -75,7 +77,7 @@ export function getHomeMetadata(lang: Lang): Metadata {
       description: isEnglish
         ? 'English-speaking chauffeurs, Mercedes fleet, airport transfers and private hire across Germany.'
         : 'Premium Limousinenservice, Flughafentransfers und VIP-Fahrten in Düsseldorf und NRW.',
-      images: ['/og-image.webp'],
+      images: ['/og-image.jpg'],
     },
   };
 }
@@ -128,6 +130,18 @@ export function getLegalMetadata(route: Exclude<RouteKey, 'home'>, lang: Lang): 
       },
 
     },
+    business: {
+      de: {
+        title: 'Business Chauffeur Düsseldorf – Fahrservice für Unternehmen',
+        description:
+          'Chauffeur-Service für Firmenkunden in Düsseldorf, NRW & Deutschland: Geschäftsfahrten, Flughafentransfer, Messe-Shuttle, Roadshows & Delegationen. Rechnung aufs Unternehmen, Mercedes-Flotte, 24/7.',
+      },
+      en: {
+        title: 'Corporate Chauffeur Service Germany – Düsseldorf & NRW',
+        description:
+          'Corporate chauffeur service in Düsseldorf, NRW and across Germany: executive travel, airport transfers, trade-fair shuttles, roadshows and delegations. Company invoicing, Mercedes fleet, 24/7.',
+      },
+    },
     personenschutzDetail: {
       de: {
         title: 'Personenschutz Düsseldorf, Köln & NRW',
@@ -154,16 +168,17 @@ export function getLegalMetadata(route: Exclude<RouteKey, 'home'>, lang: Lang): 
     },
     alternates: getAlternates(route, lang),
     openGraph: {
-      type: 'article',
+      type: 'website',
       url: getAbsoluteUrl(pathname),
       siteName: 'VIPSHUTTLE24',
       locale: isEnglish ? 'en_US' : 'de_DE',
       alternateLocale: isEnglish ? ['de_DE'] : ['en_US'],
       title: `${copy.title} | VIPSHUTTLE24`,
       description: copy.description,
+      images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'VIPSHUTTLE24 Mercedes-Flotte in Düsseldorf' }],
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
       title: `${copy.title} | VIPSHUTTLE24`,
       description: copy.description,
     },
