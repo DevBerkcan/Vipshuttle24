@@ -70,7 +70,7 @@ const objections = [
    "Die Daten gehören deinem Studio. Vor dem Start bestätigst du einen Auftragsverarbeitungsvertrag; AVV, TOM, Löschkonzept und Unterauftragsverarbeiter stehen auf der Website. Du kannst deine Daten selbst exportieren, und Marketing-E-Mails an Kund:innen gehen nur mit Double-Opt-in raus. (Keine Aussagen zum Serverstandort machen, solange er nicht offiziell dokumentiert ist – auf AVV verweisen.)",
    "Gibt es bei dir bestimmte Datenschutz-Anforderungen, die ich mit dir prüfen soll?"],
   ["„Kann ich jederzeit kündigen?“",
-   "Ja – Monats- und Jahresabos sind zum Ende des laufenden Abrechnungszeitraums kündbar. Der Test endet automatisch, es gibt kein automatisches Abo. Wichtig zu wissen: Wenn du nach dem Test kein Paket buchst, wird der Zugang gesperrt und die Daten werden nach 30 Tagen gelöscht – exportiere sie vorher, wenn du sie behalten willst.",
+   "Ja – Monats- und Jahresabos sind zum Ende des laufenden Abrechnungszeitraums kündbar. Der Test endet automatisch, es gibt kein automatisches Abo. Ohne aktiven Plan wird die Admin-Oberfläche nach dem Test gesperrt – deine Daten gehen dabei nicht verloren. (Intern: Die Software löscht Betriebsdaten aktuell 30 Tage nach Testende ohne Plan – keine Zusage „Daten bleiben dauerhaft“ geben, bis das geklärt ist.)",
    "Würdest du eher monatlich starten oder direkt jährlich mit rund 20 % Ersparnis?"],
   ["„Wie schnell kann ich starten?“",
    "Sehr schnell: Testzugang anfragen, kurzes Gespräch, wir legen dein Studio an – laut unseren Bedingungen erfolgt die Freischaltung in der Regel innerhalb von 24 Stunden. Danach Leistungen und Team eintragen, Link teilen, fertig.",
