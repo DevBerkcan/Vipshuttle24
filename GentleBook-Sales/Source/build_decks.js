@@ -92,6 +92,31 @@ const VARIANTS = {
     ],
     industry: null,
   },
+  friseur: {
+    file: "GentleBook-Friseursalon",
+    audience: "Friseursalons",
+    coverKicker: "Terminbuchung für Friseursalons",
+    coverPhone: "phone-linkpage-mila.png",
+    notifs: [
+      { ...NOTIF_BASE.wa, time: "jetzt", msg: "Hast du Samstag Zeit für Ansatz färben?" },
+      { ...NOTIF_BASE.call, time: "vor 3 Min.", msg: "2 verpasste Anrufe – während Balayage" },
+      { ...NOTIF_BASE.ig, time: "22:58", msg: "Was kostet Schneiden bei langen Haaren?" },
+      { ...NOTIF_BASE.cal, time: "Di 10:00", msg: "Termin vergessen – Strähnen-Slot leer" },
+    ],
+    pains: [
+      ["LuHourglass", "Telefon klingelt, während die Farbe einwirkt"],
+      ["LuMessageSquare", "Preisfragen per Chat: „Und bei langen Haaren?“"],
+      ["LuPalette", "Farbrezepturen auf Karteikarten und Zetteln"],
+    ],
+    calc: { req: 12, min: 3, days: 22, reqLabel: "Anfragen pro Tag (Telefon, WhatsApp, DM)" },
+    comm: { n: 120, avg: 60, rate: 10 },
+    brandPhones: [
+      ["phone-linkpage-mila.png", "Friseursalon"],
+      ["phone-linkpage-beauty.png", "Hell & elegant"],
+      ["phone-linkpage-barber.png", "Gold-Akzent"],
+    ],
+    industry: "friseur",
+  },
   barber: {
     file: "GentleBook-Barber-Friseur",
     audience: "Barbershops & Friseure",
@@ -558,6 +583,17 @@ Frage: „Wo sollen deine Kund:innen später buchen – Instagram, Website, Goog
 
   async function industrySlide(kind, main) {
     const cfg = {
+      friseur: {
+        kicker: "Für Friseursalons", title: "Gemacht für Schnitt & Farbe",
+        imgs: ["phone-step1-service.png", "phone-studio-pass.png"],
+        caps: ["Leistungen mit Preis", "Studio-Pass"],
+        rows: [
+          ["LuScissors", "Preise nach Haarlänge", "Kurz, mittel, lang – Kund:innen wählen selbst, der Preis passt.", "alle Pakete"],
+          ["LuPalette", "Farbrezepturen", "Farbformeln pro Kund:in speichern und beim nächsten Termin abrufen.", "ab Pro"],
+          ["LuUser", "Wunsch-Stylist:in", "Kund:innen buchen gezielt bei ihrer Friseurin – mit eigenem Kalender.", "alle Pakete"],
+          ["LuBell", "Kunden erinnern", "E-Mail, wenn der nächste Schnitt oder Ansatz fällig ist (mit Einwilligung).", "ab Pro"],
+        ],
+      },
       barber: {
         kicker: "Für Barbershops & Friseure", title: "Für Fades, Farbe & volle Läden",
         imgs: ["phone-walkin.png", "phone-walkin-ticket.png"],
@@ -607,6 +643,13 @@ Frage: „Wo sollen deine Kund:innen später buchen – Instagram, Website, Goog
       planTag(s, cfg.rows[i][3], rx + 0.68, y + 0.86);
     }
     const notes = {
+      friseur: `Preise nach Haarlänge: Kund:innen wählen kurz/mittel/lang, der Preis passt automatisch – keine Preisfragen mehr im Chat.
+Farbrezepturen (ab Pro): Formel, Einwirkzeit und Notizen pro Kundin speichern und beim nächsten Termin abrufen.
+Wunsch-Stylist:in: jede Friseurin mit eigenem Kalender, Arbeitszeiten und Leistungen.
+„Kunden erinnern“ (ab Pro): E-Mail, wenn der nächste Schnitt oder Ansatz fällig ist – nur mit Double-Opt-in.
+Studio-Pass: „Wie immer buchen“ mit einem Tipp – ideal für Stammkundinnen.
+Hinweis: Die Screens zeigen das Demo-Studio „Studio Mila“ mit fiktiven Daten.
+Frage: „Wie viele eurer Kundinnen kommen regelmäßig – und wer erinnert sie heute an den nächsten Termin?“`,
       barber: `Walk-in-Liste: Kunden tragen sich per Link oder am Tablet im Laden ein und sehen live ihre Position und Wartezeit. Du rufst sie im Admin auf. Im Laden-Tablet-Modus direkt zeigen, wenn möglich.
 Für Friseure: Preise nach Haarlänge (kurz/mittel/lang) und Farbrezepturen pro Kundin (ab Pro).
 Frage: „Wie viel Prozent eurer Kunden kommen ohne Termin?“`,
@@ -1004,7 +1047,7 @@ NICHT behaupten: „Server in Deutschland“ o. Ä. – der Hosting-Standort ist
   return out;
 }
 
-const JOBS = { master43: ["master", "43"], master169: ["master", "169"], barber: ["barber", "43"], beauty: ["beauty", "43"], tattoo: ["tattoo", "43"] };
+const JOBS = { master43: ["master", "43"], master169: ["master", "169"], barber: ["barber", "43"], friseur: ["friseur", "43"], beauty: ["beauty", "43"], tattoo: ["tattoo", "43"] };
 (async () => {
   const want = process.argv.slice(2);
   for (const [k, [v, r]] of Object.entries(JOBS)) if (!want.length || want.includes(k)) await buildDeck(v, r);
