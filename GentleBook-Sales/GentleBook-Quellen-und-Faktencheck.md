@@ -12,7 +12,7 @@ Stand: 18.12.2026 · Grundlage für alle Aussagen in Pitchdecks, Vertriebsleitfa
 | gentlebook.de, gentlebook-website.vercel.app, Vercel-Projekt | – | **aus der Arbeitsumgebung nicht erreichbar** (Proxy-Sperre) – Live-Stand nicht geprüft |
 | Web-Recherche Wettbewerb (18.12.2026) | Wettbewerbsanalyse | offizielle Preisseiten nicht direkt abrufbar → siehe Abschnitt 5 |
 
-**Screenshots:** Alle Produktbilder stammen aus einer lokalen, isolierten Demo-Installation (eigene SQL-Server-Datenbank `GentleBookDemo`, API im Development-Modus, UI-Production-Build auf localhost) mit **fiktiven Daten**. Es wurden keine echten Kundendaten, Zugangsdaten oder produktiven Systeme verwendet oder verändert. Demo-Studios: *Studio Mila* (Friseur), *Noir Barber Club*, *Atelier Belle Kosmetik*, *Black Lotus Tattoo* – im Deck als „Demobeispiel“ / „Demo-Studio mit fiktiven Daten“ gekennzeichnet. In zwei Admin-Screenshots wurde die angezeigte Demo-URL `localhost:3000` per Text-Ersetzung durch `https://app.gentlebook.app` ersetzt (Standard aus `siteConfig.externalAppUrl`).
+**Screenshots:** Alle Produktbilder stammen aus einer lokalen, isolierten Demo-Installation (eigene SQL-Server-Datenbank `GentleBookDemo`, API im Development-Modus, UI-Production-Build auf localhost) mit **fiktiven Daten**. Es wurden keine echten Kundendaten, Zugangsdaten oder produktiven Systeme verwendet oder verändert. Demo-Studios: *Studio Mila* (Friseur), *Noir Barber Club*, *Atelier Belle Kosmetik*, *Black Lotus Tattoo* – im Deck als „Demobeispiel“ / „Demo-Studio mit fiktiven Daten“ gekennzeichnet. In den Admin-Screenshots wurde die angezeigte Demo-URL `localhost:3000` per Text-Ersetzung durch `https://app.gentlebook.de` ersetzt (künftige App-Domain nach dem Domain-Tausch; Screenshots neu aufgenommen am 18.12.2026).
 
 ## 2. Funktionsmatrix (aus dem Code verifiziert)
 
@@ -101,7 +101,7 @@ Alle Beispiele sind als Beispielrechnung / hypothetisch gekennzeichnet; die Prov
 ## 6. Offene Punkte vor dem Einsatz
 
 - [ ] **QR-Code / Button-Ziel** `https://www.gentlebook.de/register` live prüfen (Domain war aus der Umgebung nicht erreichbar; Route `/register` existiert im Website-Code, deutsche Seiten ohne `/de`-Präfix).
-- [ ] App-Domain `app.gentlebook.app` in den Dashboard-Screenshots bestätigen.
+- [ ] Domain-Tausch umsetzen: App unter `app.gentlebook.de` (so in den Screenshots), Website unter `gentlebook.de` (QR-Code-Ziel `/register`).
 - [ ] KI-Funktionen: Ist der KI-Provider in Produktion aktiv konfiguriert?
 - [ ] Hosting-Region in AVV/Unterauftragsverarbeiter-Liste klären.
 - [ ] Widerspruch Testende/Datenlöschung (Punkt 5.1) auflösen.
