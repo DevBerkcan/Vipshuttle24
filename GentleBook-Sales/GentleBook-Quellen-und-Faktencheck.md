@@ -92,7 +92,7 @@ Alle Beispiele sind als Beispielrechnung / hypothetisch gekennzeichnet; die Prov
 
 ## 5. Abweichungen Website ↔ Code (bitte prüfen)
 
-1. **Daten nach Testende:** Website-FAQ sinngemäß „deine Daten gehen nicht verloren“. Code (`SubscriptionService.cs`, `RetentionPeriodDays = 30`): Zugang wird gesperrt, Betriebsdaten werden **30 Tage nach Ablauf gelöscht**. Deck und Leitfaden nennen die Code-Variante.
+1. **Daten nach Testende:** Website-FAQ sinngemäß „deine Daten gehen nicht verloren“. Code (`SubscriptionService.cs`, `RetentionPeriodDays = 30`): Zugang wird gesperrt, Betriebsdaten werden **30 Tage nach Ablauf gelöscht**. Deck (Anhang „Vertrag & Kündigung“ und Sprechernotizen der Preisfolie) übernimmt seit 18.12.2026 die Website-Formulierung; die Sprechernotiz der Anhangsfolie weist intern auf die 30-Tage-Löschung hin. Der Vertriebsleitfaden (Einwand 11) nennt noch die Code-Variante.
 2. **Agency-Preis:** Website zeigt „auf Anfrage“, `pricing.ts` enthält 99 €/950 €. Deck: „auf Anfrage“.
 3. **Erinnerung „24 h vorher“:** Falls irgendwo so formuliert – technisch E-Mail am Vortag (08:00 UTC).
 4. **„Dedizierter Account Manager“ und „SLA“ (Agency):** Website-Versprechen, im Code nicht abbildbar – organisatorisch sicherstellen.

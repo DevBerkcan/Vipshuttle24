@@ -795,7 +795,7 @@ Frage: „Was müsste ein Buchungssystem können, damit es sich für dich wirkli
 
 Bedingungen: 14 Tage kostenlos mit allen Funktionen außer KI, ohne Kreditkarte, kein automatisches Abo. Monats- und Jahresabos sind zum Ende des Abrechnungszeitraums kündbar. Preise sind Endpreise (Kleinunternehmer nach § 19 UStG).
 
-Wichtig, falls gefragt: Ohne gebuchtes Paket wird der Zugang nach dem Test gesperrt; die Daten werden nach 30 Tagen gelöscht.`);
+Falls gefragt: Ohne aktiven Plan wird die Admin-Oberfläche nach dem Test gesperrt – die Daten gehen dabei nicht verloren. Die Aktivierung eines Plans wird aktuell manuell innerhalb von 24 Stunden bearbeitet.`);
   }
 
   // ════════════ 15 · Jetzt starten ════════════
@@ -929,7 +929,7 @@ NICHT behaupten: „Server in Deutschland“ o. Ä. – der Hosting-Standort ist
     const s = add("GB Inhalt hell", SEC.app, "Anhang · Vertrag & Kündigung", "Fair und flexibel");
     const rows = [
       ["Test", "14 Tage kostenlos, alle Funktionen außer KI, ohne Limits. Keine Kreditkarte, kein automatisches Abo."],
-      ["Nach dem Test", "Ohne gebuchtes Paket wird der Zugang gesperrt. Deine Daten bleiben 30 Tage erhalten, danach werden sie gelöscht."],
+      ["Nach dem Test", "Ohne aktiven Plan wird die Admin-Oberfläche gesperrt – deine Daten gehen dabei nicht verloren."],
       ["Laufzeit", "Monatlich oder jährlich im Voraus – Jahresabo rund 20 % günstiger."],
       ["Kündigung", "Jederzeit zum Ende des laufenden Abrechnungszeitraums."],
       ["Wechsel des Pakets", "Upgrade jederzeit; Downgrade, solange deine Nutzung in die Limits passt."],
@@ -940,7 +940,7 @@ NICHT behaupten: „Server in Deutschland“ o. Ä. – der Hosting-Standort ist
       { text: r[1], options: { color: C.ink, fill: { color: i % 2 ? C.white : C.soft } } },
     ]);
     s.addTable(rows2, { x: M, y: 1.75, w: CW, colW: [2.2, CW - 2.2], fontSize: 13, fontFace: BODY, border: { type: "none" }, rowH: 0.72, valign: "middle", margin: [0.08, 0.15, 0.08, 0.15] });
-    s.addNotes("Bedingungen laut Website und Code. Verbindlich sind die AGB.\nHinweis zum Testende: Der Code löscht Betriebsdaten 30 Tage nach Ablauf eines Tests ohne Paket. Die Website-FAQ formuliert „deine Daten gehen nicht verloren“ – bitte intern abgleichen.");
+    s.addNotes("Bedingungen laut Website und Code. Verbindlich sind die AGB.\nTestende (Formulierung wie Website-FAQ): Ohne aktiven Plan wird die Admin-Oberfläche gesperrt – die Daten gehen dabei nicht verloren. Die Aktivierung eines Plans wird aktuell manuell innerhalb von 24 Stunden bearbeitet.\nIntern: Die aktuelle Software löscht Betriebsdaten 30 Tage nach Testablauf ohne Plan (SubscriptionService, RetentionPeriodDays = 30). Keine Zusage „Daten bleiben dauerhaft“ geben, bis das geklärt ist.");
   }
 
   // A6 Funktionsvergleich
