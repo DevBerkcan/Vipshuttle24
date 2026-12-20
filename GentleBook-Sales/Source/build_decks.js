@@ -116,6 +116,7 @@ const VARIANTS = {
       ["phone-linkpage-barber.png", "Gold-Akzent"],
     ],
     industry: "friseur",
+    finderQuote: "„Ich weiß nicht, welche Farbe oder welcher Schnitt zu mir passt.“",
   },
   barber: {
     file: "GentleBook-Barber-Friseur",
@@ -141,6 +142,7 @@ const VARIANTS = {
       ["phone-linkpage-tattoo.png", "Dunkles Design"],
     ],
     industry: "barber",
+    finderQuote: "„Ich weiß nicht genau, welche Leistung ich buchen soll.“",
   },
   beauty: {
     file: "GentleBook-Beauty-Kosmetik",
@@ -191,6 +193,7 @@ const VARIANTS = {
       ["phone-linkpage-beauty.png", "Hell & elegant"],
     ],
     industry: "tattoo",
+    finderQuote: "„Ich weiß nicht genau, welche Leistung ich buchen soll.“",
   },
 };
 
@@ -585,8 +588,8 @@ Frage: „Wo sollen deine Kund:innen später buchen – Instagram, Website, Goog
     const cfg = {
       friseur: {
         kicker: "Für Friseursalons", title: "Gemacht für Schnitt & Farbe",
-        imgs: ["phone-step1-service.png", "phone-studio-pass.png"],
-        caps: ["Leistungen mit Preis", "Studio-Pass"],
+        imgs: ["phone-step1-service.png", "phone-step2-staff.png"],
+        caps: ["Leistungen mit Preis", "Wunsch-Stylist:in"],
         rows: [
           ["LuScissors", "Preise nach Haarlänge", "Kurz, mittel, lang – Kund:innen wählen selbst, der Preis passt.", "alle Pakete"],
           ["LuPalette", "Farbrezepturen", "Farbformeln pro Kund:in speichern und beim nächsten Termin abrufen.", "ab Pro"],
@@ -647,7 +650,6 @@ Frage: „Wo sollen deine Kund:innen später buchen – Instagram, Website, Goog
 Farbrezepturen (ab Pro): Formel, Einwirkzeit und Notizen pro Kundin speichern und beim nächsten Termin abrufen.
 Wunsch-Stylist:in: jede Friseurin mit eigenem Kalender, Arbeitszeiten und Leistungen.
 „Kunden erinnern“ (ab Pro): E-Mail, wenn der nächste Schnitt oder Ansatz fällig ist – nur mit Double-Opt-in.
-Studio-Pass: „Wie immer buchen“ mit einem Tipp – ideal für Stammkundinnen.
 Hinweis: Die Screens zeigen das Demo-Studio „Studio Mila“ mit fiktiven Daten.
 Frage: „Wie viele eurer Kundinnen kommen regelmäßig – und wer erinnert sie heute an den nächsten Termin?“`,
       barber: `Walk-in-Liste: Kunden tragen sich per Link oder am Tablet im Laden ein und sehen live ihre Position und Wartezeit. Du rufst sie im Admin auf. Im Laden-Tablet-Modus direkt zeigen, wenn möglich.
@@ -671,7 +673,7 @@ Frage: „Wie viele Anfragen bekommt ihr pro Woche – und wie viele davon werde
     fit(s, mock("phone-service-finder.png"), M - 0.2, 1.65, pw, H - 1.65 - 0.55);
     const rx = M - 0.2 + pw + 0.25, rw = W - M - rx;
     card(s, rx, 1.65, rw, 1.15, { fill: C.soft, noShadow: true });
-    T(s, "„Ich weiß nicht, welche Behandlung zu meiner Haut passt.“", { x: rx + 0.3, y: 1.75, w: rw - 0.6, h: 0.95, fontFace: HEAD, fontSize: 18, italic: true, color: C.ink, valign: "middle" });
+    T(s, v.finderQuote || "„Ich weiß nicht, welche Behandlung zu meiner Haut passt.“", { x: rx + 0.3, y: 1.75, w: rw - 0.6, h: 0.95, fontFace: HEAD, fontSize: 18, italic: true, color: C.ink, valign: "middle" });
     T(s, "Der Service-Finder fragt kurz nach und schlägt passende Leistungen aus deinem Angebot vor – mit Preis, Dauer und direkter Buchung.", { x: rx, y: 3.0, w: rw, h: 0.95, fontSize: 15, color: C.ink });
     const ai = [
       ["LuWandSparkles", "Brand-Import", "übernimmt Farben, Logo & Leistungen von deiner Website", "ab Pro"],
@@ -877,7 +879,7 @@ Konkreten nächsten Termin vereinbaren (Einrichtungstermin oder Rückruf). Den K
     const s = pres.addSlide({ masterName: "GB Titel", sectionTitle: SEC.app });
     T(s, "ANHANG", { x: M, y: 2.6, w: CW, h: 0.4, fontSize: 13, bold: true, color: C.tealLight, charSpacing: 2 });
     T(s, "Antworten für Rückfragen", { x: M, y: 3.0, w: CW, h: 1.0, fontFace: HEAD, fontSize: 38, bold: true, color: C.white });
-    T(s, "FAQ · Datenschutz · Einrichtung · Wechsel · Vertrag · Funktionen · Branchen · Vergleich", { x: M, y: 4.1, w: CW, h: 0.5, fontSize: 14, color: "C9C6E6" });
+    T(s, v.industry ? "FAQ · Datenschutz · Einrichtung · Wechsel · Vertrag · Funktionen · Vergleich" : "FAQ · Datenschutz · Einrichtung · Wechsel · Vertrag · Funktionen · Branchen · Vergleich", { x: M, y: 4.1, w: CW, h: 0.5, fontSize: 14, color: "C9C6E6" });
     s.addNotes("Anhang – nur bei Rückfragen zeigen. Über die Folienübersicht direkt zur passenden Folie springen.");
   }
 

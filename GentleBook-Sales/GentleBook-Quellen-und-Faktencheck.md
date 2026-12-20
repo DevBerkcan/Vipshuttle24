@@ -87,6 +87,7 @@ Stand: 18.12.2026 · Grundlage für alle Aussagen in Pitchdecks, Vertriebsleitfa
 | Barber/Friseur | 15 × 2 × 22 = 660 Min. = 11 Std.; 132 Std./Jahr | 200 × 30 € × 10 % = 600 € − 59 € = 541 €/Monat, 6.492 €/Jahr |
 | Beauty/Kosmetik | 8 × 4 × 22 = 704 Min. ≈ 11,7 Std.; ≈ 141 Std./Jahr | 80 × 75 € × 10 % = 600 € → 541 €/Monat, 6.492 €/Jahr |
 | Tattoo/Piercing | 6 × 8 × 22 = 1.056 Min. = 17,6 Std.; ≈ 211 Std./Jahr | 40 × 150 € × 10 % = 600 € → 541 €/Monat, 6.492 €/Jahr |
+| Friseursalon | 12 × 3 × 22 = 792 Min. = 13,2 Std.; ≈ 158 Std./Jahr | 120 × 60 € × 10 % = 720 € − 59 € = 661 €/Monat, 7.932 €/Jahr |
 
 Alle Beispiele sind als Beispielrechnung / hypothetisch gekennzeichnet; die Provision ist keinem Anbieter zugeordnet. Hinweis auf der Folie: Viele Plattformen berechnen Provision nur auf Marktplatz-Neukund:innen; GentleBook wickelt keine Zahlungen ab.
 
