@@ -60,7 +60,7 @@ Stand: 18.12.2026 · Grundlage für alle Aussagen in Pitchdecks, Vertriebsleitfa
 - Monatsbudget je Studio: Standard **20 $** (`Configuration/OpenAiPricing.cs`, `PlatformDefaultMonthlyBudgetUsd`), pro Studio im SuperAdmin überschreibbar; Reset zum Monatsersten.
 - Prüfung vor jedem KI-Aufruf (`AiUsageGate`); Warn-Mail an Studio bei 80 %, bei 100 % Mail an Studio + Ops-Alert (`AiBudgetService`).
 - Bei leerem Budget: Service-Finder, Chat, KI-Texte „Kunden erinnern“, Mitarbeiter-Taglines laufen **ohne KI** weiter; **Diktat und Akten-Zusammenfassung** (ab Pro) liefern eine Fehlermeldung (503).
-- Studio sieht den Verbrauch im Admin (in $) und kann „Mehr KI-Kapazität anfragen“; SuperAdmin verkauft Zusatzpakete A/B/C (20/50/100 €) mit automatischer Rechnung.
+- Studio sieht den Verbrauch im Admin (in $) und kann „Mehr KI-Kapazität anfragen“; SuperAdmin verkauft Zusatzpakete A/B/C (20/50/100 €) mit automatischer Rechnung; ein Paket gilt nur für den laufenden Kalendermonat (`TenantAiBudget.PeriodTopUpUsd`, API-PR vom 23.12.2026) und schließt die offene Anfrage des Studios.
 - Nicht ins Budget gezählt: KI-Analyse beim Brand-Import (`LlmServiceListExtractor`).
 - Kommunikation: Deck, Website (Paketliste, FAQ, AGB § 5) und Vertriebsunterlagen nennen „monatliches KI-Kontingent“ ohne Dollarbetrag.
 

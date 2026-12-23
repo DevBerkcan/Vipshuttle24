@@ -188,7 +188,7 @@ const s1 = sec("Kapitel 1", "Das Produkt – was GentleBook kann", `
 <tr><td>läuft <b>ohne KI</b> weiter</td><td>Service-Finder (regelbasiert), Chat, KI-Texte „Kunden erinnern“ (Standardtext), KI-Vorschläge fürs Team</td></tr>
 <tr><td><b>pausiert</b> bis Monatsanfang</td><td>Diktat & Akten-Zusammenfassung (ab Pro – gilt also auch für Pro-Studios)</td></tr>
 </table>
-<p class="small" style="margin:1.5mm 0 0"><b>Intern:</b> Standard 20 $ KI-Kosten pro Studio und Monat (grob: über 10.000 Finder-Erklärungen oder rund 2.000 Diktate). Warn-Mail an das Studio bei 80 %, bei 100 % Mail an Studio und Team. Zusatzpakete A/B/C: 20 / 50 / 100 € (Berk-Can schaltet frei, Rechnung geht automatisch raus). <b>Nach außen keinen Dollarbetrag nennen.</b></p>
+<p class="small" style="margin:1.5mm 0 0"><b>Intern:</b> Standard 20 $ KI-Kosten pro Studio und Monat (grob: über 10.000 Finder-Erklärungen oder rund 2.000 Diktate). Warn-Mail an das Studio bei 80 %, bei 100 % Mail an Studio und Team. Zusatzpakete A/B/C: 20 / 50 / 100 €, gelten <b>bis Monatsende</b> (Berk-Can schaltet frei, Rechnung geht einmalig automatisch raus). <b>Nach außen keinen Dollarbetrag nennen.</b></p>
 </div>
 `, true);
 
@@ -424,7 +424,7 @@ const obj = [
   ["Wie schnell kann ich starten?", "Test anfragen, Freischaltung in der Regel innerhalb von 24 h, gemeinsam einrichten, Link teilen."],
   ["Gibt es SMS- oder WhatsApp-Erinnerungen?", "Nein – Erinnerung per E-Mail am Tag vor dem Termin. Ehrlich sagen, Wunsch notieren und weitergeben."],
   ["Können Kund:innen anzahlen?", "Nein, GentleBook wickelt keine Zahlungen ab. Gegen Ausfälle helfen Erinnerung, Stornofrist, Warteliste und No-Show-Markierung."],
-  ["Ist die KI unbegrenzt?", "Nein – es gibt ein monatliches KI-Kontingent, großzügig für den Studioalltag. Ist es leer, laufen Finder und Chat ohne KI weiter; zum Monatsanfang ist es wieder voll, mehr ist dazubuchbar."],
+  ["Ist die KI unbegrenzt?", "Nein – es gibt ein monatliches KI-Kontingent, großzügig für den Studioalltag. Ist es leer, laufen Finder und Chat ohne KI weiter; zum Monatsanfang ist es wieder voll, mehr ist für den laufenden Monat dazubuchbar."],
   ["Kann ich meine Kundenliste importieren?", "Es gibt keinen Import. Kund:innen werden bei der ersten Buchung angelegt; künftige Termine trägst du einmalig ein. Größere Bestände: mit dem Team besprechen."],
 ];
 const s7 = sec("Kapitel 7", "Einwände – Kurzantworten", `
