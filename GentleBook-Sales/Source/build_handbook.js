@@ -76,7 +76,7 @@ const cover = `
 <div class="grid3" style="margin-bottom:3.5mm">
   <div class="card"><div class="kicker">Starter</div><div class="price">29 €<span class="small"> / Monat</span></div><p class="small">oder 278 € jährlich</p><p>Solo & kleine Teams: 2 Mitarbeiter-Konten, 15 Leistungen, 200 Buchungen/Monat</p></div>
   <div class="card teal"><div class="kicker">Pro · empfohlen</div><div class="price">59 €<span class="small"> / Monat</span></div><p class="small">oder 566 € jährlich</p><p>Teams: 10 Konten, 50 Leistungen, unbegrenzte Buchungen, Statistiken, Empfehlungen, NiSV, Priority Support</p></div>
-  <div class="card"><div class="kicker">Agency</div><div class="price">99 €<span class="small"> / Monat</span></div><p class="small">oder 950 € jährlich</p><p>Alles unbegrenzt + Stempelpass, Gutscheine, Bewertungen, Anamnese, eigene Domain, API, KI</p></div>
+  <div class="card"><div class="kicker">Agency</div><div class="price">99 €<span class="small"> / Monat</span></div><p class="small">oder 950 € jährlich</p><p>Alles unbegrenzt + Stempelpass, Gutscheine, Bewertungen, Anamnese, eigene Domain, API, KI (mit Monatskontingent)</p></div>
 </div>
 
 <div class="grid2">
@@ -180,6 +180,16 @@ const s1 = sec("Kapitel 1", "Das Produkt – was GentleBook kann", `
 <li><b>KI-Texte</b> für „Kunden erinnern“ (ab Pro) · <b>Chat-Assistent</b> auf der Buchungsseite (Agency).</li>
 <li>Vorschläge sind Empfehlungen, <b>keine medizinische Beratung</b>. <b>Im Test ist KI nicht enthalten.</b></li>
 </ul>
+<div class="card teal" style="margin-top:2mm">
+<h3>KI-Kontingent – so erklärst du es</h3>
+<p class="say" style="margin:0 0 1.5mm">„Die KI-Funktionen haben ein monatliches Kontingent, das für den normalen Studioalltag großzügig bemessen ist. Ist es aufgebraucht, laufen Finder und Chat automatisch ohne KI weiter – deine Kund:innen bekommen trotzdem passende Vorschläge. Zum Monatsanfang ist es wieder voll, und mehr kannst du jederzeit dazubuchen.“</p>
+<table style="margin:0">
+<tr><th style="width:38%">Was passiert, wenn es leer ist</th><th>Funktion</th></tr>
+<tr><td>läuft <b>ohne KI</b> weiter</td><td>Service-Finder (regelbasiert), Chat, KI-Texte „Kunden erinnern“ (Standardtext), KI-Vorschläge fürs Team</td></tr>
+<tr><td><b>pausiert</b> bis Monatsanfang</td><td>Diktat & Akten-Zusammenfassung (ab Pro – gilt also auch für Pro-Studios)</td></tr>
+</table>
+<p class="small" style="margin:1.5mm 0 0"><b>Intern:</b> Standard 20 $ KI-Kosten pro Studio und Monat (grob: über 10.000 Finder-Erklärungen oder rund 2.000 Diktate). Warn-Mail an das Studio bei 80 %, bei 100 % Mail an Studio und Team. Zusatzpakete A/B/C: 20 / 50 / 100 € (Berk-Can schaltet frei, Rechnung geht automatisch raus). <b>Nach außen keinen Dollarbetrag nennen.</b></p>
+</div>
 `, true);
 
 // ───────────────────── 2 · Matrix ─────────────────────
@@ -217,7 +227,7 @@ const s2 = sec("Kapitel 2", "Funktionen nach Paket", `
 <tr><th>Funktion</th><th class="c" style="width:13%">Starter</th><th class="c" style="width:13%">Pro</th><th class="c" style="width:13%">Agency</th></tr>
 ${M.map((r) => `<tr><td>${r[0]}</td><td class="c">${r[1]}</td><td class="c">${r[2]}</td><td class="c">${r[3]}</td></tr>`).join("")}
 </table>
-<p class="small">Branchenfunktionen erscheinen je nach eingestellter Branche des Studios. Im 14-Tage-Test sind alle Funktionen ohne Limits enthalten – außer KI.</p>
+<p class="small">Branchenfunktionen erscheinen je nach eingestellter Branche des Studios. Im 14-Tage-Test sind alle Funktionen ohne Limits enthalten – außer KI. KI-Funktionen nutzen ein monatliches KI-Kontingent (siehe Kapitel 1).</p>
 <div class="warn"><b>Gibt es nicht:</b> SMS- oder WhatsApp-Erinnerungen · Umbuchen durch Kund:innen (nur Storno + neue Buchung) · Online-Anzahlungen/-Zahlungen der Endkund:innen · Einbettung als Widget/iFrame auf der Website (nur Verlinkung) · Import von Kundenlisten (nur Export) · Auslastungs-/Uhrzeit-Analysen · Kassensystem/TSE · Apple/Google Wallet · Marktplatz/Reichweite.</div>
 `);
 
@@ -414,6 +424,7 @@ const obj = [
   ["Wie schnell kann ich starten?", "Test anfragen, Freischaltung in der Regel innerhalb von 24 h, gemeinsam einrichten, Link teilen."],
   ["Gibt es SMS- oder WhatsApp-Erinnerungen?", "Nein – Erinnerung per E-Mail am Tag vor dem Termin. Ehrlich sagen, Wunsch notieren und weitergeben."],
   ["Können Kund:innen anzahlen?", "Nein, GentleBook wickelt keine Zahlungen ab. Gegen Ausfälle helfen Erinnerung, Stornofrist, Warteliste und No-Show-Markierung."],
+  ["Ist die KI unbegrenzt?", "Nein – es gibt ein monatliches KI-Kontingent, großzügig für den Studioalltag. Ist es leer, laufen Finder und Chat ohne KI weiter; zum Monatsanfang ist es wieder voll, mehr ist dazubuchbar."],
   ["Kann ich meine Kundenliste importieren?", "Es gibt keinen Import. Kund:innen werden bei der ersten Buchung angelegt; künftige Termine trägst du einmalig ein. Größere Bestände: mit dem Team besprechen."],
 ];
 const s7 = sec("Kapitel 7", "Einwände – Kurzantworten", `
@@ -478,6 +489,7 @@ const s9 = sec("Kapitel 9", "Leitplanken: Was wir sagen – und was nicht", `
 <li>„SMS/WhatsApp-Erinnerung“, „24 Stunden vorher“</li>
 <li>„Kund:innen können online anzahlen / umbuchen“</li>
 <li>„Server in Deutschland“ (nicht dokumentiert)</li>
+<li>„KI unbegrenzt“ oder Dollarbeträge zum KI-Kontingent</li>
 <li>„Deine Daten bleiben nach dem Test für immer“</li>
 <li>„Du sparst X € / X Stunden“ als Versprechen</li>
 <li>„Anbieter Y ist schlecht / nimmt 35 %“</li>

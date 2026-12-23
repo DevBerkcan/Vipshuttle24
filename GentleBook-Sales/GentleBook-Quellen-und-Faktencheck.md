@@ -56,6 +56,14 @@ Stand: 18.12.2026 · Grundlage für alle Aussagen in Pitchdecks, Vertriebsleitfa
 | KI-Chat-Assistent, KI-Design, KI-Kurzprofile | – | – | ✓ | – | KI im Test ausgeschlossen |
 | DSGVO-Selbstexport (Art. 15), Löschanfrage | ✓ | ✓ | ✓ | ✓ | |
 
+### KI-Kontingent (aus dem Code, Stand 23.12.2026)
+- Monatsbudget je Studio: Standard **20 $** (`Configuration/OpenAiPricing.cs`, `PlatformDefaultMonthlyBudgetUsd`), pro Studio im SuperAdmin überschreibbar; Reset zum Monatsersten.
+- Prüfung vor jedem KI-Aufruf (`AiUsageGate`); Warn-Mail an Studio bei 80 %, bei 100 % Mail an Studio + Ops-Alert (`AiBudgetService`).
+- Bei leerem Budget: Service-Finder, Chat, KI-Texte „Kunden erinnern“, Mitarbeiter-Taglines laufen **ohne KI** weiter; **Diktat und Akten-Zusammenfassung** (ab Pro) liefern eine Fehlermeldung (503).
+- Studio sieht den Verbrauch im Admin (in $) und kann „Mehr KI-Kapazität anfragen“; SuperAdmin verkauft Zusatzpakete A/B/C (20/50/100 €) mit automatischer Rechnung.
+- Nicht ins Budget gezählt: KI-Analyse beim Brand-Import (`LlmServiceListExtractor`).
+- Kommunikation: Deck, Website (Paketliste, FAQ, AGB § 5) und Vertriebsunterlagen nennen „monatliches KI-Kontingent“ ohne Dollarbetrag.
+
 ### Nicht vorhanden (im Deck bewusst nicht beworben)
 - SMS- oder WhatsApp-Erinnerungen
 - Umbuchen durch Kund:innen (nur Storno)
@@ -103,7 +111,8 @@ Alle Beispiele sind als Beispielrechnung / hypothetisch gekennzeichnet; die Prov
 
 - [ ] **QR-Code / Button-Ziel** `https://www.gentlebook.de/register` live prüfen (Domain war aus der Umgebung nicht erreichbar; Route `/register` existiert im Website-Code, deutsche Seiten ohne `/de`-Präfix).
 - [ ] Domain-Tausch umsetzen: App unter `app.gentlebook.de` (so in den Screenshots), Website unter `gentlebook.de` (QR-Code-Ziel `/register`).
-- [ ] KI-Funktionen: Ist der KI-Provider in Produktion aktiv konfiguriert?
+- [ ] KI-Funktionen: Ist der KI-Provider in Produktion aktiv konfiguriert (und welches Modell)?
+- [ ] AGB-Ergänzung zum KI-Kontingent (§ 5) und Agency-Preis (§ 6) rechtlich prüfen.
 - [ ] Hosting-Region in AVV/Unterauftragsverarbeiter-Liste klären.
 - [ ] Widerspruch Testende/Datenlöschung (Punkt 5.1) auflösen.
 - [ ] Wettbewerbspreise vor jeder Nutzung auf den offiziellen Anbieterseiten gegenprüfen; Celmae nicht gefunden.

@@ -686,7 +686,7 @@ Frage: „Wie viele Anfragen bekommt ihr pro Woche – und wie viele davon werde
       T(s, [{ text: ai[i][1] + "  ", options: { bold: true } }, { text: ai[i][2], options: { color: C.mist } }], { x: rx + 0.56, y: y - 0.03, w: rw - 1.7, h: 0.6, fontSize: 12.5 });
       planTag(s, ai[i][3], rx + rw - 0.98, y + 0.08);
     }
-    T(s, "Vorschläge sind Empfehlungen – verbindlich bleibt dein Angebot. Keine medizinische Beratung. Im Testzeitraum sind KI-Funktionen nicht enthalten.", { x: rx, y: H - 0.85, w: rw, h: 0.4, fontSize: 10, color: C.mist });
+    T(s, "Vorschläge sind Empfehlungen – verbindlich bleibt dein Angebot. Keine medizinische Beratung. KI-Funktionen nutzen ein monatliches KI-Kontingent; ist es aufgebraucht, laufen Finder und Chat automatisch ohne KI weiter. Im Test nicht enthalten.", { x: rx, y: H - 1.05, w: rw, h: 0.6, fontSize: 10, color: C.mist, valign: "bottom" });
     s.addNotes(
 `Situation: Eine Kundin weiß nicht, welche Behandlung passt – und schreibt dir deshalb lange Chats.
 
@@ -695,7 +695,10 @@ Der Service-Finder (ab Pro) stellt ein paar Fragen bzw. nimmt eine kurze Beschre
 Weitere KI-Helfer: Brand-Import (ab Pro), KI-Texte für „Kunden erinnern“ (ab Pro), Chat-Assistent auf der Buchungsseite und KI-Kurzprofile fürs Team (Agency). Für Kosmetik: Diktat und Kurz-Zusammenfassung der Kundenakte (ab Pro).
 
 Keine großen Versprechen: „Die KI ersetzt keine Beratung – sie hilft, schneller zum passenden Termin zu kommen.“
-Hinweis: Im 14-Tage-Test sind KI-Funktionen nicht enthalten.`);
+Hinweis: Im 14-Tage-Test sind KI-Funktionen nicht enthalten.
+
+KI-Kontingent: Jedes Studio hat ein monatliches KI-Kontingent, das sich zum Monatsanfang erneuert. Für den normalen Studioalltag reicht es gut. Ist es aufgebraucht, laufen Service-Finder, Chat und KI-Texte automatisch ohne KI weiter (regelbasiert bzw. Standardtext) – Diktat und Akten-Zusammenfassung pausieren bis zum nächsten Monat. Bei 80 % bekommt das Studio eine E-Mail; mehr Kontingent ist jederzeit buchbar.
+Intern: Standard 20 $ pro Monat; Zusatzpakete 20 / 50 / 100 €. Keinen Dollarbetrag nennen.`);
   }
 
   // ════════════ 11 · Warum GentleBook ════════════
@@ -809,7 +812,7 @@ Frage: „Was müsste ein Buchungssystem können, damit es sich für dich wirkli
       { name: "Pro", price: "59 €", per: "/ Monat", year: "oder 566 € jährlich", who: "Für wachsende Teams", hi: true,
         f: ["10 Mitarbeiter-Konten", "50 Leistungen", "Unbegrenzte Buchungen", "Statistiken & Umsatz", "Empfehlungen & Pakete", "Priority Support"] },
       { name: "Agency", price: "99 €", per: "/ Monat", year: "oder 950 € jährlich", who: "Für Marke & Bindung",
-        f: ["Alles unbegrenzt", "Treuepass & Gutscheine", "Bewertungen & Anamnese", "Eigene Domain & API", "KI-Funktionen", "Account Manager"] },
+        f: ["Alles unbegrenzt", "Treuepass & Gutscheine", "Bewertungen & Anamnese", "Eigene Domain & API", "KI mit Monatskontingent", "Account Manager"] },
     ];
     const gap = 0.25, cw = (CW - 2 * gap) / 3, cy = 1.6, ch = 4.25;
     for (let i = 0; i < 3; i++) {
@@ -830,13 +833,14 @@ Frage: „Was müsste ein Buchungssystem können, damit es sich für dich wirkli
     const conds = ["14 Tage kostenlos", "Ohne Kreditkarte", "Monatlich kündbar", "Keine Einrichtungsgebühr"];
     const pw = (CW - 3 * 0.15) / 4;
     for (let i = 0; i < 4; i++) pill(s, conds[i], M + i * (pw + 0.15), 6.12, { w: pw, fs: 11, h: 0.4, fill: C.soft, bold: true });
-    T(s, "Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer ausgewiesen. Jährliche Zahlung im Voraus – rund 20 % günstiger. Test: alle Funktionen außer KI, ohne Limits.", { x: M, y: 6.62, w: CW, h: 0.3, fontSize: 9, color: C.mist });
+    T(s, "Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer ausgewiesen. Jährliche Zahlung im Voraus – rund 20 % günstiger. Test: alle Funktionen außer KI, ohne Limits. KI-Funktionen mit monatlichem Kontingent.", { x: M, y: 6.62, w: CW, h: 0.3, fontSize: 9, color: C.mist });
     s.addNotes(
 `Erst fragen, dann empfehlen: „Wie viele Leute im Team sollen Termine bekommen?“
 
 • Starter (29 € / Monat oder 278 € im Jahr): bis 2 Mitarbeiter-Konten, 15 Leistungen, 200 Buchungen im Monat.
 • Pro (59 € / Monat oder 566 € im Jahr) – Empfehlung für Teams: bis 10 Mitarbeiter-Konten, 50 Leistungen, unbegrenzte Buchungen, Statistiken, Empfehlungsprogramm, „Kunden erinnern“, Behandlungspakete, Priority Support.
-• Agency (99 € / Monat oder 950 € im Jahr): ohne Limits, Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, API, KI-Funktionen, Standort-Admins, Account Manager.
+• Agency (99 € / Monat oder 950 € im Jahr): ohne Limits, Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, API, KI-Funktionen mit monatlichem KI-Kontingent, Standort-Admins, Account Manager.
+  Zum KI-Kontingent: „Für den normalen Studioalltag großzügig bemessen. Ist es aufgebraucht, laufen Finder und Chat automatisch ohne KI weiter, und zum Monatsanfang ist es wieder voll. Mehr kannst du jederzeit dazubuchen.“
 
 Bedingungen: 14 Tage kostenlos mit allen Funktionen außer KI, ohne Kreditkarte, kein automatisches Abo. Monats- und Jahresabos sind zum Ende des Abrechnungszeitraums kündbar. Preise sind Endpreise (Kleinunternehmer nach § 19 UStG).
 
@@ -978,13 +982,14 @@ NICHT behaupten: „Server in Deutschland“ o. Ä. – der Hosting-Standort ist
       ["Laufzeit", "Monatlich oder jährlich im Voraus – Jahresabo rund 20 % günstiger."],
       ["Kündigung", "Jederzeit zum Ende des laufenden Abrechnungszeitraums."],
       ["Wechsel des Pakets", "Upgrade jederzeit; Downgrade, solange deine Nutzung in die Limits passt."],
+      ["KI-Kontingent", "KI-Funktionen nutzen ein monatliches Kontingent. Ist es aufgebraucht, laufen Finder und Chat ohne KI weiter – mehr ist jederzeit buchbar."],
       ["Preise", "Endpreise, keine Einrichtungsgebühr. Gemäß § 19 UStG keine Umsatzsteuer."],
     ];
     const rows2 = rows.map((r, i) => [
       { text: r[0], options: { bold: true, color: C.ink, fill: { color: i % 2 ? C.white : C.soft } } },
       { text: r[1], options: { color: C.ink, fill: { color: i % 2 ? C.white : C.soft } } },
     ]);
-    s.addTable(rows2, { x: M, y: 1.75, w: CW, colW: [2.2, CW - 2.2], fontSize: 13, fontFace: BODY, border: { type: "none" }, rowH: 0.72, valign: "middle", margin: [0.08, 0.15, 0.08, 0.15] });
+    s.addTable(rows2, { x: M, y: 1.75, w: CW, colW: [2.2, CW - 2.2], fontSize: 13, fontFace: BODY, border: { type: "none" }, rowH: 0.64, valign: "middle", margin: [0.08, 0.15, 0.08, 0.15] });
     s.addNotes("Bedingungen laut Website und Code. Verbindlich sind die AGB.\nTestende (Formulierung wie Website-FAQ): Ohne aktiven Plan wird die Admin-Oberfläche gesperrt – die Daten gehen dabei nicht verloren. Die Aktivierung eines Plans wird aktuell manuell innerhalb von 24 Stunden bearbeitet.\nIntern: Die aktuelle Software löscht Betriebsdaten 30 Tage nach Testablauf ohne Plan (SubscriptionService, RetentionPeriodDays = 30). Keine Zusage „Daten bleiben dauerhaft“ geben, bis das geklärt ist.");
   }
 
@@ -1011,7 +1016,7 @@ NICHT behaupten: „Server in Deutschland“ o. Ä. – der Hosting-Standort ist
     const body = rows.map((r, i) => r.map((c, k) => ({ text: c, options: { color: c === N ? "A0A4B4" : k && c === Y ? C.teal : C.ink, bold: k > 0 && c === Y, align: k ? "center" : "left", fill: { color: i % 2 ? C.white : C.soft } } })));
     const c0 = wide ? 6.2 : 4.3, cx = (CW - c0) / 3;
     s.addTable([hdr, ...body], { x: M, y: 1.55, w: CW, colW: [c0, cx, cx, cx], fontSize: 12, fontFace: BODY, border: { type: "solid", color: C.white, pt: 1 }, rowH: 0.36, valign: "middle", margin: [0.03, 0.1, 0.03, 0.1] });
-    T(s, "Branchenfunktionen sind abhängig von deiner Branche. KI-Funktionen sind im Test nicht enthalten. Stand: Dezember 2026.", { x: M, y: 6.72, w: CW, h: 0.3, fontSize: 9, color: C.mist });
+    T(s, "Branchenfunktionen sind abhängig von deiner Branche. KI-Funktionen sind im Test nicht enthalten und nutzen ein monatliches KI-Kontingent. Stand: Dezember 2026.", { x: M, y: 6.72, w: CW, h: 0.3, fontSize: 9, color: C.mist });
     s.addNotes("Detailvergleich laut Tarif-Konfiguration im Code (PlanLimits, Feature-Gates). Bei Unsicherheit lieber nachfragen und nachreichen, als etwas falsch zu versprechen.");
   }
 

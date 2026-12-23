@@ -99,6 +99,7 @@ const leitfaden = page("GentleBook – Vertriebsleitfaden", `
 <li>Erinnerungen laufen <b>per E-Mail am Tag vor dem Termin</b>.</li>
 <li>Stempelpass, Treuepunkte, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, API und KI-Chat sind <b>Agency</b>. Empfehlungen, „Kunden erinnern“, Behandlungspakete, NiSV und Statistiken <b>ab Pro</b>.</li>
 <li>Im 14-Tage-Test sind <b>alle Funktionen außer KI</b> enthalten.</li>
+<li>KI-Funktionen haben ein <b>monatliches KI-Kontingent</b>: großzügig für den Studioalltag, erneuert sich zum Monatsanfang, erweiterbar. Ist es leer, laufen Finder und Chat ohne KI weiter; Diktat und Akten-Zusammenfassung pausieren. Nie „KI unbegrenzt“ sagen.</li>
 <li>Wettbewerber nie abwerten und keine Konditionen anderer Anbieter nennen, die nicht aktuell geprüft sind. Die Provisionsrechnung im Deck ist <b>hypothetisch</b>.</li>
 <li>Demo-Studios (Studio Mila, Noir Barber Club, Atelier Belle Kosmetik, Black Lotus Tattoo) sind <b>fiktiv</b> – so auch benennen.</li>
 </ul>
