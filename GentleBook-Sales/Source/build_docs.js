@@ -111,14 +111,14 @@ ${objections.map(([q, a, f], i) => `<div class="card"><div class="q">${i + 1}. $
 <tr><th>Situation</th><th>Empfehlung</th></tr>
 <tr><td>Solo oder zu zweit, überschaubares Angebot, unter 200 Online-Buchungen im Monat</td><td><b>Starter</b> – 29 €/Monat (278 €/Jahr)</td></tr>
 <tr><td>Team ab 3 Personen, mehr als 15 Leistungen, Wunsch nach Statistiken, Empfehlungen oder NiSV</td><td><b>Pro</b> – 59 €/Monat (566 €/Jahr)</td></tr>
-<tr><td>Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, mehrere Standorte, KI</td><td><b>Agency</b> – 99 €/Monat (Jahrespreis nach Rücksprache)</td></tr>
+<tr><td>Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, mehrere Standorte, KI</td><td><b>Agency</b> – 99 €/Monat (950 €/Jahr)</td></tr>
 </table>
 
 <h2>Nach dem Gespräch</h2>
 <ul>
 <li>Testzugang über <b>gentlebook.de/register</b> anfragen lassen (QR-Code im Deck).</li>
 <li>Einrichtungstermin direkt im Kalender vereinbaren.</li>
-<li>Bei offenen Fragen (Datenschutz, Datenübernahme, Agency-Jahrespreis) schriftlich nachfassen – nur Zusagen machen, die intern abgestimmt sind.</li>
+<li>Bei offenen Fragen (Datenschutz, Datenübernahme, Sonderwünsche im Agency-Paket) schriftlich nachfassen – nur Zusagen machen, die intern abgestimmt sind.</li>
 </ul>
 <p class="small">Stand: Dezember 2026. Grundlage: Quellcode GentleBook API/UI und Marketing-Website. Details siehe GentleBook-Quellen-und-Faktencheck.md.</p>
 `);
