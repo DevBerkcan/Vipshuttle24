@@ -251,7 +251,7 @@ const s3 = sec("Kapitel 3", "Preise, Test & Vertrag", `
 </div>
 <div class="warn"><b>Intern – vor Zusagen klären:</b>
 <ul style="margin-bottom:0">
-<li><b>Agency</b> kostet 99 € im Monat. Auf Website und im Deck steht noch „auf Anfrage“ – den Preis im Gespräch nennen ist okay, Jährlich 950 €. Sonderwünsche (mehrere Standorte, eigene Domain) mit Berk-Can abstimmen.</li>
+<li><b>Agency</b> kostet 99 € im Monat oder 950 € im Jahr – so steht es auch im Deck und auf der Website. Sonderwünsche (mehrere Standorte, eigene Domain) mit Berk-Can abstimmen.</li>
 <li><b>Daten nach dem Test:</b> Die Software löscht Betriebsdaten aktuell 30 Tage nach Testende ohne Plan. Daher <b>nicht</b> „deine Daten bleiben für immer“ sagen. Sicher ist: „Ohne Plan wird der Zugang gesperrt. Buch rechtzeitig, dann geht es nahtlos weiter.“</li>
 <li><b>Rabatte, Sonderkonditionen, verlängerte Tests:</b> nur nach Rücksprache.</li>
 </ul></div>

@@ -808,7 +808,7 @@ Frage: „Was müsste ein Buchungssystem können, damit es sich für dich wirkli
         f: ["2 Mitarbeiter-Konten", "15 Leistungen", "200 Buchungen / Monat", "Buchungs- & Link-Seite", "E-Mail-Erinnerungen"] },
       { name: "Pro", price: "59 €", per: "/ Monat", year: "oder 566 € jährlich", who: "Für wachsende Teams", hi: true,
         f: ["10 Mitarbeiter-Konten", "50 Leistungen", "Unbegrenzte Buchungen", "Statistiken & Umsatz", "Empfehlungen & Pakete", "Priority Support"] },
-      { name: "Agency", price: "Auf Anfrage", per: "", year: "individuelles Angebot", who: "Für Marke & Bindung",
+      { name: "Agency", price: "99 €", per: "/ Monat", year: "oder 950 € jährlich", who: "Für Marke & Bindung",
         f: ["Alles unbegrenzt", "Treuepass & Gutscheine", "Bewertungen & Anamnese", "Eigene Domain & API", "KI-Funktionen", "Account Manager"] },
     ];
     const gap = 0.25, cw = (CW - 2 * gap) / 3, cy = 1.6, ch = 4.25;
@@ -836,7 +836,7 @@ Frage: „Was müsste ein Buchungssystem können, damit es sich für dich wirkli
 
 • Starter (29 € / Monat oder 278 € im Jahr): bis 2 Mitarbeiter-Konten, 15 Leistungen, 200 Buchungen im Monat.
 • Pro (59 € / Monat oder 566 € im Jahr) – Empfehlung für Teams: bis 10 Mitarbeiter-Konten, 50 Leistungen, unbegrenzte Buchungen, Statistiken, Empfehlungsprogramm, „Kunden erinnern“, Behandlungspakete, Priority Support.
-• Agency (Preis auf Anfrage): ohne Limits, Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, API, KI-Funktionen, Standort-Admins, Account Manager.
+• Agency (99 € / Monat oder 950 € im Jahr): ohne Limits, Treue-/Stempelpass, Gutscheine, Bewertungen, Anamnesebögen, eigene Domain, API, KI-Funktionen, Standort-Admins, Account Manager.
 
 Bedingungen: 14 Tage kostenlos mit allen Funktionen außer KI, ohne Kreditkarte, kein automatisches Abo. Monats- und Jahresabos sind zum Ende des Abrechnungszeitraums kündbar. Preise sind Endpreise (Kleinunternehmer nach § 19 UStG).
 

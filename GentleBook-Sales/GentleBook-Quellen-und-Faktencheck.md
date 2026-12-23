@@ -71,7 +71,7 @@ Stand: 18.12.2026 · Grundlage für alle Aussagen in Pitchdecks, Vertriebsleitfa
 |---|---|---|---|
 | Starter | 29 € | 278 € | `pricing.ts` |
 | Pro (empfohlen) | 59 € | 566 € | `pricing.ts` |
-| Agency | auf Anfrage | – | `Pricing.tsx` zeigt „Preis auf Anfrage“ (in `pricing.ts` intern 99 € / 950 € als `business`) |
+| Agency | 99 € | 950 € | `pricing.ts` (`business`); `Pricing.tsx` zeigt den Preis seit dem Website-PR vom 23.12.2026 (vorher „Preis auf Anfrage“) |
 
 - 14 Tage Test, keine Kreditkarte, kein automatisches Abo (`siteConfig`: `trialDays 14`, `trialRequiresCreditCard false`, `trialAutoConverts false`)
 - Test: alle Funktionen außer KI, ohne Limits
@@ -94,7 +94,7 @@ Alle Beispiele sind als Beispielrechnung / hypothetisch gekennzeichnet; die Prov
 ## 5. Abweichungen Website ↔ Code (bitte prüfen)
 
 1. **Daten nach Testende:** Website-FAQ sinngemäß „deine Daten gehen nicht verloren“. Code (`SubscriptionService.cs`, `RetentionPeriodDays = 30`): Zugang wird gesperrt, Betriebsdaten werden **30 Tage nach Ablauf gelöscht**. Deck (Anhang „Vertrag & Kündigung“ und Sprechernotizen der Preisfolie) übernimmt seit 18.12.2026 die Website-Formulierung; die Sprechernotiz der Anhangsfolie weist intern auf die 30-Tage-Löschung hin. Der Vertriebsleitfaden (Einwand 11) ebenfalls, mit internem Hinweis auf die 30-Tage-Löschung.
-2. **Agency-Preis:** Website zeigt „auf Anfrage“, `pricing.ts` enthält 99 €/950 €. **Entscheidung 23.12.2026: 99 €/Monat bzw. 950 €/Jahr** (wie `pricing.ts`). Vertriebshandbuch und Leitfaden nennen diese Preise; Pitchdecks und Website zeigen weiterhin „auf Anfrage“.
+2. **Agency-Preis:** Website zeigt „auf Anfrage“, `pricing.ts` enthält 99 €/950 €. **Entscheidung 23.12.2026: 99 €/Monat bzw. 950 €/Jahr** (wie `pricing.ts`). Pitchdecks, Vertriebshandbuch und Leitfaden nennen diese Preise; die Website zeigt sie nach dem Merge von gentlebook-website PR 1 (bis dahin live noch „auf Anfrage“).
 3. **Erinnerung „24 h vorher“:** Falls irgendwo so formuliert – technisch E-Mail am Vortag (08:00 UTC).
 4. **„Dedizierter Account Manager“ und „SLA“ (Agency):** Website-Versprechen, im Code nicht abbildbar – organisatorisch sicherstellen.
 5. **Hosting-Standort:** nicht dokumentiert (API + SQL bei MonsterASP, Frontend bei Vercel). Im Deck **keine** Aussage „Server in Deutschland“.
