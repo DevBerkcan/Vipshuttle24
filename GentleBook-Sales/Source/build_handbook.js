@@ -568,7 +568,12 @@ const s11 = sec("Kapitel 11", "Checklisten, Materialien & Kontakte", `
 </div>
 <h3>Deine Vergütung</h3>
 <div class="card teal">
-<p style="margin-top:0">Du bekommst <b>20 % Provision</b> auf die Paketpreise der Kund:innen, die du gewinnst.</p>
+<p style="margin-top:0">Du bekommst <b>20 % Provision</b> auf die Paketpreise der Kund:innen, die du gewinnst – <b>so lange, wie die Kund:in zahlt</b>.</p>
+<ul style="margin-bottom:1.5mm">
+<li><b>Abrechnung im Rhythmus der Kund:in:</b> zahlt sie monatlich, bekommst du deine Provision monatlich; zahlt sie jährlich, bekommst du sie jährlich.</li>
+<li><b>Kündigt die Kund:in, endet auch deine Provision</b> für dieses Studio.</li>
+<li>Der kostenlose Test zählt nicht – Provision gibt es erst für bezahlte Pakete.</li>
+</ul>
 <table style="margin-bottom:1mm">
 <tr><th>Paket</th><th class="c">Kund:in zahlt</th><th class="c">Deine Provision</th></tr>
 <tr><td>Starter monatlich</td><td class="c">29 €</td><td class="c"><b>5,80 €</b> / Monat</td></tr>
@@ -578,7 +583,7 @@ const s11 = sec("Kapitel 11", "Checklisten, Materialien & Kontakte", `
 <tr><td>Pro jährlich</td><td class="c">566 €</td><td class="c"><b>113,20 €</b> / Jahr</td></tr>
 <tr><td>Agency jährlich</td><td class="c">950 €</td><td class="c"><b>190,00 €</b> / Jahr</td></tr>
 </table>
-<p class="small" style="margin:0">Beispiel: 10 Studios im Pro-Paket (monatlich) = 118 € Provision im Monat. Laufzeit, Auszahlung und Regeln bei Kündigung stehen in deiner Vertriebsvereinbarung. Der kostenlose Test zählt nicht – gezählt werden bezahlte Pakete.</p>
+<p class="small" style="margin:0">Beispiel: 10 Studios im Pro-Paket (monatlich) = 118 € Provision jeden Monat, solange alle zahlen. Tipp: Gute Einrichtung und Nachbetreuung halten Kund:innen – und damit deine Provision.</p>
 </div>
 <div class="box" style="margin-top:3.5mm"><b>Intern zu ergänzen:</b> interner Kanal für Leads & Übergaben · wer die Freischaltung macht und wie schnell · Freigabe der Teamfotos für Präsentationen.</div>
 <p class="small" style="margin-top:4mm">Stand: Dezember 2026. Grundlage: Quellcode GentleBook API & App, Marketing-Website, Pitchdecks. Änderungen an Preisen oder Funktionen werden zuerst im Faktencheck nachgezogen.</p>
