@@ -76,7 +76,7 @@ const cover = `
 <div class="grid3" style="margin-bottom:3.5mm">
   <div class="card"><div class="kicker">Starter</div><div class="price">29 €<span class="small"> / Monat</span></div><p class="small">oder 278 € jährlich</p><p>Solo & kleine Teams: 2 Mitarbeiter-Konten, 15 Leistungen, 200 Buchungen/Monat</p></div>
   <div class="card teal"><div class="kicker">Pro · empfohlen</div><div class="price">59 €<span class="small"> / Monat</span></div><p class="small">oder 566 € jährlich</p><p>Teams: 10 Konten, 50 Leistungen, unbegrenzte Buchungen, Statistiken, Empfehlungen, NiSV, Priority Support</p></div>
-  <div class="card"><div class="kicker">Agency</div><div class="price">auf Anfrage</div><p class="small">individuelles Angebot</p><p>Alles unbegrenzt + Stempelpass, Gutscheine, Bewertungen, Anamnese, eigene Domain, API, KI</p></div>
+  <div class="card"><div class="kicker">Agency</div><div class="price">99 €<span class="small"> / Monat</span></div><p class="small">jährlich nach Rücksprache</p><p>Alles unbegrenzt + Stempelpass, Gutscheine, Bewertungen, Anamnese, eigene Domain, API, KI</p></div>
 </div>
 
 <div class="grid2">
@@ -227,7 +227,7 @@ const s3 = sec("Kapitel 3", "Preise, Test & Vertrag", `
 <tr><th style="width:18%">Paket</th><th style="width:15%">Monatlich</th><th style="width:15%">Jährlich</th><th>Limits</th><th style="width:26%">Für wen</th></tr>
 <tr><td><b>Starter</b></td><td>29 €</td><td>278 €</td><td>2 Konten · 15 Leistungen · 200 Buchungen/Monat</td><td>Solo, Duo, überschaubares Angebot</td></tr>
 <tr><td><b>Pro</b> (empfohlen)</td><td>59 €</td><td>566 €</td><td>10 Konten · 50 Leistungen · unbegrenzte Buchungen</td><td>Teams ab 3 Personen, wachsende Studios</td></tr>
-<tr><td><b>Agency</b></td><td colspan="2">auf Anfrage</td><td>alles unbegrenzt</td><td>Marke, Treueprogramm, mehrere Standorte</td></tr>
+<tr><td><b>Agency</b></td><td>99 €</td><td>nach Rücksprache</td><td>alles unbegrenzt</td><td>Marke, Treueprogramm, mehrere Standorte</td></tr>
 </table>
 <div class="grid2">
 <div class="card">
@@ -251,7 +251,7 @@ const s3 = sec("Kapitel 3", "Preise, Test & Vertrag", `
 </div>
 <div class="warn"><b>Intern – vor Zusagen klären:</b>
 <ul style="margin-bottom:0">
-<li><b>Agency-Preis</b> nicht selbst nennen – „individuelles Angebot“, Anfrage an Berk-Can weitergeben.</li>
+<li><b>Agency</b> kostet 99 € im Monat. Auf Website und im Deck steht noch „auf Anfrage“ – den Preis im Gespräch nennen ist okay, Jahrespreis und Sonderwünsche (mehrere Standorte, eigene Domain) mit Berk-Can abstimmen.</li>
 <li><b>Daten nach dem Test:</b> Die Software löscht Betriebsdaten aktuell 30 Tage nach Testende ohne Plan. Daher <b>nicht</b> „deine Daten bleiben für immer“ sagen. Sicher ist: „Ohne Plan wird der Zugang gesperrt. Buch rechtzeitig, dann geht es nahtlos weiter.“</li>
 <li><b>Rabatte, Sonderkonditionen, verlängerte Tests:</b> nur nach Rücksprache.</li>
 </ul></div>
@@ -481,7 +481,7 @@ const s9 = sec("Kapitel 9", "Leitplanken: Was wir sagen – und was nicht", `
 <li>„Deine Daten bleiben nach dem Test für immer“</li>
 <li>„Du sparst X € / X Stunden“ als Versprechen</li>
 <li>„Anbieter Y ist schlecht / nimmt 35 %“</li>
-<li>Agency-Preise, Rabatte, SLAs oder Fristen ohne Rücksprache</li>
+<li>Rabatte, Agency-Jahrespreis, SLAs oder Fristen ohne Rücksprache</li>
 <li>„Kommt bald“ für Funktionen ohne Termin</li>
 </ul></div>
 </div>
@@ -563,10 +563,23 @@ const s11 = sec("Kapitel 11", "Checklisten, Materialien & Kontakte", `
 <p class="small">Hinweis: Die Domains werden aktuell umgestellt (App → app.gentlebook.de, Website → gentlebook.de). Bis zur Umstellung Links vor dem Termin einmal prüfen.</p>
 <h3>Ansprechpartner im Team</h3>
 <div class="grid2">
-<div class="card"><b>Berk-Can</b> · Gründer & Lead Developer<br><span class="muted">Agency-Anfragen, Preise & Sonderkonditionen, Produktfragen, Freischaltung</span></div>
+<div class="card"><b>Berk-Can</b> · Gründer & Lead Developer<br><span class="muted">Agency-Angebote, Sonderkonditionen, Produktfragen, Freischaltung, Provisionsabrechnung</span></div>
 <div class="card"><b>Medin</b> · Backend-Spezialist<br><span class="muted">Technische Fragen, Datenübernahme, Schnittstellen</span></div>
 </div>
-<div class="box" style="margin-top:3.5mm"><b>Intern zu ergänzen:</b> deine Vergütung/Provision · interner Kanal für Leads & Übergaben · wer die Freischaltung macht und wie schnell · Freigabe der Teamfotos für Präsentationen.</div>
+<h3>Deine Vergütung</h3>
+<div class="card teal">
+<p style="margin-top:0">Du bekommst <b>20 % Provision</b> auf die Paketpreise der Kund:innen, die du gewinnst.</p>
+<table style="margin-bottom:1mm">
+<tr><th>Paket</th><th class="c">Kund:in zahlt</th><th class="c">Deine Provision</th></tr>
+<tr><td>Starter monatlich</td><td class="c">29 €</td><td class="c"><b>5,80 €</b> / Monat</td></tr>
+<tr><td>Pro monatlich</td><td class="c">59 €</td><td class="c"><b>11,80 €</b> / Monat</td></tr>
+<tr><td>Agency monatlich</td><td class="c">99 €</td><td class="c"><b>19,80 €</b> / Monat</td></tr>
+<tr><td>Starter jährlich</td><td class="c">278 €</td><td class="c"><b>55,60 €</b> / Jahr</td></tr>
+<tr><td>Pro jährlich</td><td class="c">566 €</td><td class="c"><b>113,20 €</b> / Jahr</td></tr>
+</table>
+<p class="small" style="margin:0">Beispiel: 10 Studios im Pro-Paket (monatlich) = 118 € Provision im Monat. Laufzeit, Auszahlung und Regeln bei Kündigung stehen in deiner Vertriebsvereinbarung. Der kostenlose Test zählt nicht – gezählt werden bezahlte Pakete.</p>
+</div>
+<div class="box" style="margin-top:3.5mm"><b>Intern zu ergänzen:</b> interner Kanal für Leads & Übergaben · wer die Freischaltung macht und wie schnell · Freigabe der Teamfotos für Präsentationen.</div>
 <p class="small" style="margin-top:4mm">Stand: Dezember 2026. Grundlage: Quellcode GentleBook API & App, Marketing-Website, Pitchdecks. Änderungen an Preisen oder Funktionen werden zuerst im Faktencheck nachgezogen.</p>
 `);
 
