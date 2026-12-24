@@ -38,6 +38,7 @@ DOCS = [  # (Datei, Titel) – Reihenfolge = Anzeige
     ('GentleBook-Beauty-Kosmetik.pptx', 'Deck Beauty & Kosmetik'),
     ('GentleBook-Tattoo-Piercing.pptx', 'Deck Tattoo & Piercing'),
     ('GentleBook-Vertriebsleitfaden.pdf', 'Einwände-Leitfaden (intern)'),
+    ('GentleBook-Nachfass-Vorlagen.pdf', 'Nachfass-Vorlagen Tag 7 und 11 (intern)'),
     ('GentleBook-Wettbewerbsanalyse.pdf', 'Wettbewerbsanalyse (intern)'),
     ('GentleBook-Quellen-und-Faktencheck.pdf', 'Quellen & Faktencheck (intern)'),
 ]
